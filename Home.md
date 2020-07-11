@@ -87,7 +87,7 @@ ft的目标是打造一个从交易平台到成熟的策略开发、以及提供
 
 ## 2. 运行示例
 下面是一个简单的演示图：
-![image](https://github.com/DuckDuckDuck0/ft/tree/master/img/demo.jpg)
+![image](https://github.com/DuckDuckDuck0/ft/blob/master/img/demo.jpg)
 <center>图2.1 trading-engine和strategy运行示例</center>
 <br>
 
@@ -106,7 +106,7 @@ FT是一个基于C++的低延迟交易系统，它包含两部分，一是交易
 
 ### 3.2. 基本架构
 如图3.1所示，FT采用交易引擎与策略分离的体系，即策略引擎与交易引擎是不同的进程，通过redis进行交互。交易引擎为策略提供仓位管理、订单管理、风险管理、订单管理、资金管理、行情推送等功能，策略则可以是基于数据或是订单驱动的，也可是基本面驱动的，这个掌控权完全在策略编写端。同时对接的交易接口被抽象为Gateway，要扩展新的Gateway只需要满足Gateway的开发规范即可。
-![image](https://github.com/DuckDuckDuck0/ft/tree/master/img/framework.png)
+![image](https://github.com/DuckDuckDuck0/ft/blob/master/img/framework.png)
 <center>图3.1 整体架构图</center>
 
 从上图可看出，对于交易引擎可分为3个主要模块
@@ -120,7 +120,7 @@ FT是一个基于C++的低延迟交易系统，它包含两部分，一是交易
 ### 4.1. 模块之间的交互
 订单和订单回报把各个模块关联了起来，下图描述的是从发送订单到接收到订单，各个模块之间是如何协调运行的
 
-![image](https://github.com/DuckDuckDuck0/ft/tree/master/img/Trading.png)
+![image](https://github.com/DuckDuckDuck0/ft/blob/master/img/Trading.png)
 <center>图4.1 交易引擎模块交互</center><br>
 
 1. 交易管理模块（TM）收到策略发来的订单后，把订单发给风险管理模块（RM），如RM模块拒绝则直接回复策略订单完结
@@ -218,7 +218,7 @@ def listen_and_trasmit_order():
 7. 收到tick数据后，需要对浮动盈亏进行更新。这个可选，因为tick数据变动频繁，频繁地对仓位进行更新可能会影响性能，目前没有对浮动盈亏进行更新，策略需要的话可自行计算
 
 流程如下图所示：
-![仓位更新流程](https://github.com/DuckDuckDuck0/ft/tree/master/img/PosMgr.png)
+![仓位更新流程](https://github.com/DuckDuckDuck0/ft/blob/master/img/PosMgr.png)
 <center>图4.2 仓位更新流程</center>
 
 #### 4.2.4. 订单管理（RM模块的子规则）
@@ -317,12 +317,12 @@ class Gateway {
 ### 4.5. 交易引擎初始化
 <br>
 
-![image](https://github.com/DuckDuckDuck0/ft/tree/master/img/登录流程.png)
+![image](https://github.com/DuckDuckDuck0/ft/blob/master/img/登录流程.png)
 
 ## 5. 策略模型
 数据驱动
 
-![image](https://github.com/DuckDuckDuck0/ft/tree/master/img/MarketDataFlow.png)
+![image](https://github.com/DuckDuckDuck0/ft/blob/master/img/MarketDataFlow.png)
 
 ## 6. 目录结构
 ### 6.1. include
